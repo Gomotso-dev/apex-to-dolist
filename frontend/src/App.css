@@ -1,0 +1,49 @@
+* { box-sizing: border-box; font-family: Inter, Arial, sans-serif; }
+body { margin: 0; background: #FFFFFF; color: #0F0F2A; }
+.login-wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; background: white; }
+.logo-img { width: 220px; margin-bottom: 16px; }
+.logo-small { width: 90px; }
+.card { background: white; padding: 28px; border-radius: 20px; width: 100%; max-width: 380px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: 1px solid #EEEEFF; }
+.card h2 { color: #0F0F2A; margin: 0; text-align: center; }
+.card p { color: #666; text-align: center; margin: 0; }
+.card input, .add-row input { padding: 14px; border-radius: 10px; border: 1px solid #DDD; background: #F7F7FF; color: #0F0F2A; width: 100%; outline: none; }
+.btn-primary { background: #4B1FA8; color: white; border: none; padding: 14px; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 16px; }
+.btn-create { background: white; border: 2px solid #4B1FA8; color: #4B1FA8; padding: 12px; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 16px; }
+.btn-create:hover { background: #4B1FA8; color: white; }
+.hint { font-size: 13px !important; }
+.card small { color: #888; text-align: center; }
+.app { padding-bottom: 90px; }
+.app header { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: white; border-bottom: 1px solid #EEE; }
+.app header button { background: #F0F0FF; color: #0F0F2A; border: none; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.app main { max-width: 600px; margin: 0 auto; padding: 20px; }
+.add-row { display: flex; gap: 10px; margin: 16px 0; }
+.add-row button { background: #4B1FA8; color: white; border: none; padding: 12px 18px; border-radius: 10px; font-weight: 700; cursor: pointer; }
+.list-card, .item { background: #F7F7FF; padding: 16px; border-radius: 14px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; border: 1px solid #EEEEFF; }
+.bar { height: 8px; background: #EEE; border-radius: 10px; overflow: hidden; margin: 10px 0; }
+.bar div { height: 100%; background: #00C2A8; }
+.filters { display: flex; gap: 8px; margin: 12px 0; }
+.filters button { padding: 8px 16px; border-radius: 20px; border: 1px solid #DDD; background: white; color: #0F0F2A; cursor: pointer; }
+.filters .active { background: #4B1FA8; color: white; border-color: #4B1FA8; }
+.item { cursor: default; gap: 10px; }
+.item span { flex: 1; }
+.item .done { text-decoration: line-through; opacity: 0.5; }
+.del { background: transparent; border: none; cursor: pointer; font-size: 16px; }
+.empty { opacity: 0.6; text-align: center; margin-top: 30px; }
+
+/* HOME BIG BUTTONS */
+.home-hero { text-align: center; padding: 20px 0; }
+.home-hero h1 { margin: 10px 0 6px; }
+.big-nav { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+.big-btn { display: flex; align-items: center; gap: 16px; padding: 20px; border-radius: 20px; border: none; cursor: pointer; text-align: left; width: 100%; color: white; box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+.home-btn { background: linear-gradient(135deg, #4B1FA8, #7C5CFF); }
+.list-btn { background: linear-gradient(135deg, #00C2A8, #00A8FF); }
+.big-icon { font-size: 42px; background: rgba(255,255,255,0.25); width: 68px; height: 68px; border-radius: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.big-title { font-size: 22px; font-weight: 800; display: block; }
+.big-sub { font-size: 13px; opacity: 0.85; display: block; margin-top: 2px; }
+.big-btn:active { transform: scale(0.98); }
+
+/* BOTTOM NAV - HOME + LISTS ONLY */
+.bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: white; border-top: 1px solid #EEE; display: flex; justify-content: space-around; padding: 14px 0 18px; z-index: 10; box-shadow: 0 -5px 20px rgba(0,0,0,0.06); }
+.bottom-nav button { background: none; border: none; display: flex; flex-direction: column; align-items: center; font-size: 28px; color: #999; cursor: pointer; gap: 2px; padding: 6px 24px; border-radius: 14px; }
+.bottom-nav button span { font-size: 13px; font-weight: 700; }
+.bottom-nav button.active { color: #4B1}
