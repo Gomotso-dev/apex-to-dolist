@@ -127,7 +127,6 @@ Run these commands from the `frontend` directory.
 - Improve application performance.
 - Enhance user experience.
 - Introduce additional task management functionality.
-- Configure production deployment.
 
 ## Team Apex
 
