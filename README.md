@@ -22,7 +22,6 @@ Apex To-Do List is a web-based task management application developed by Team Ape
 | CSS | User interface styling |
 | Supabase | Backend, authentication and database |
 | Git & GitHub | Version control and collaboration |
-| Vitest | Automated testing |
 
 ## Project Structure
 
@@ -35,8 +34,6 @@ apex-to-dolist/
 │   └── vite.config.js
 ├── supabase/
 │   └── schema.sql
-├── App.jsx
-├── supabaseClient.js
 ├── .gitignore
 └── README.md
 ```
@@ -80,7 +77,7 @@ For the standard Vite configuration:
 
 ```env
 VITE_SUPABASE_URL=your_supabase_project_url
-VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
 ```
 
 Never commit environment files containing actual credentials.
@@ -97,13 +94,9 @@ Open the local URL provided by Vite, usually:
 
 ## Database Configuration
 
-The project uses Supabase for backend functionality.
-
-The database schema is located at:
-
-`supabase/schema.sql`
-
-Configure the Supabase project and apply the required database schema before running database-dependent features.
+1. Create a Supabase project.
+2. Open the SQL Editor, paste in `supabase/schema.sql` and run it once.
+3. This creates the `lists` and `items` tables with Row Level Security, so each user can only access their own data.
 
 ## Available Scripts
 
@@ -118,22 +111,19 @@ Run these commands from the `frontend` directory.
 
 ## Hosting and Deployment
 
-- **Frontend:** Hosting platform to be confirmed.
-- **Backend:** Supabase.
-- **Source Code:** GitHub.
-
-Production deployment details will be added once hosting is configured.
+- **Frontend:** Vercel, https://apex-to-dolist.vercel.app
+- **Backend:** Supabase (authentication and database).
+- **Source code:** GitHub.
 
 ## Known Issues and Limitations
 
-- Supabase credentials must be configured locally.
-- Database-dependent functionality requires the correct schema and permissions.
-- Production hosting configuration is still to be documented.
-- Further testing and improvements are ongoing.
+- No automated tests yet.
+- Refreshing the page returns you to the home screen.
+- There is no password reset in the app.
 
 ## Future Improvements
 
-- Expand automated test coverage.
+- Add automated tests.
 - Improve application performance.
 - Enhance user experience.
 - Introduce additional task management functionality.
